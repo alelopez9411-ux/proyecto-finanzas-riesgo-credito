@@ -1,0 +1,14 @@
+variable,IV,poder
+cuenta_corriente,0.659,sospechosa
+historial_credito,0.291,media
+ahorros,0.188,media
+duracion_grupo,0.167,media
+proposito,0.164,media
+monto_grupo,0.126,media
+propiedad,0.112,media
+antiguedad_empleo,0.086,débil
+vivienda,0.086,débil
+edad_grupo,0.071,débil
+otros_planes_cuotas,0.058,débil
+otros_deudores,0.031,débil
+tipo_trabajo,0.009,inútil
