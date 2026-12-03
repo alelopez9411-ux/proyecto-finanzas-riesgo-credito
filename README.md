@@ -5,7 +5,7 @@ Proyecto de finanzas y marketing con estadística, machine learning y un tablero
 1. **Riesgo de crédito:** ¿a qué clientes aprobarles un crédito? (German Credit, 1.000 clientes)
 2. **Campaña:** ¿a cuántos clientes conviene llamar para ofrecerles un depósito a plazo? (Bank Marketing, 41.188 llamadas)
 
-> **Tablero en vivo:** _(enlace de Streamlit, por agregar)_
+> **Tablero en vivo:** [Abrir el tablero interactivo](https://proyecto-finanzas-riesgo-credito-nerabj2mswb3skkfbh6ubq.streamlit.app/)
 
 ![Resumen](docs/img/tablero_resumen.png)
 
